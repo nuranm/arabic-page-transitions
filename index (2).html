@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>انتقالات الصفحات · ١٠ أشكال شغالة</title>
+<meta name="theme-color" content="#0a0d12">
+<style>
+:root{--bg:#0a0d12;--surface:#111823;--surface-2:#151f2d;--line:rgba(255,255,255,.08);--line-strong:rgba(255,255,255,.16);
+--text:#e8eef6;--muted:#93a3b8;--brand:#6ee7c7;--brand-ink:#08121d;--radius:18px}
+html[data-theme="light"]{--bg:#f4f6fa;--surface:#ffffff;--surface-2:#eef2f8;--line:#e3e9f2;--line-strong:#d3dbe8;
+--text:#131a24;--muted:#5e6a7c;--brand:#0f7a6b;--brand-ink:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Arabic","Tajawal","Segoe UI",Tahoma,Arial,sans-serif;
+line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1100px,100%);margin-inline:auto;padding-inline:clamp(14px,4vw,28px)}
+.hero{padding:clamp(26px,7vw,56px) 0 8px;text-align:center}
+.kill{position:static;display:block;width:max-content;margin:0 auto 12px;font:inherit;font-size:12px;padding:8px 14px;border-radius:99px;
+background:var(--surface);border:1px solid var(--line-strong);color:var(--muted);cursor:pointer;transition:.2s}
+.kill:hover{color:var(--text);border-color:#ef6461}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:99px;background:var(--surface);
+border:1px solid var(--line);font-size:12px;color:var(--muted)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--brand)}
+h1{font-size:clamp(24px,7vw,40px);margin:14px 0 8px;line-height:1.25}
+h1 span{color:var(--brand)}
+.lede{color:var(--muted);font-size:clamp(13px,3.6vw,15px);max-width:58ch;margin:0 auto}
+.grid{display:grid;grid-template-columns:1fr;gap:16px;padding:22px 0 60px}
+@media(min-width:820px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;display:flex;flex-direction:column;gap:10px}
+.chead{display:flex;align-items:flex-start;gap:10px}
+.num{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:var(--surface-2);color:var(--brand);
+font-size:12px;font-weight:700;flex:0 0 auto}
+h2{font-size:16px;margin:0;display:flex;flex-wrap:wrap;gap:8px;align-items:baseline}
+.ar{color:var(--muted);font-weight:400;font-size:13px}
+.tag{font-size:11px;color:var(--muted);background:var(--surface-2);padding:2px 8px;border-radius:99px;display:inline-block;margin-top:4px}
+.when,.how{font-size:13px;color:var(--muted);margin:0}
+.when b,.how b{color:var(--text);font-weight:600}
+.frame{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--surface-2)}
+.eg-frame{width:100%;height:230px;border:0;display:block;background:transparent}
+.acts{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto}
+.copy{font:inherit;font-size:13px;padding:9px 16px;border-radius:11px;border:0;background:var(--brand);color:var(--brand-ink);
+font-weight:700;cursor:pointer;transition:.18s}
+.copy:hover{filter:brightness(1.08)}
+.copy.done{background:#0f7a4d;color:#fff}
+.meta{font-size:11px;color:var(--muted)}
+.toast{position:fixed;inset-inline:0;bottom:18px;margin-inline:auto;width:max-content;max-width:90vw;background:#0f7a4d;color:#fff;
+padding:10px 16px;border-radius:12px;font-size:13px;opacity:0;transform:translateY(10px);transition:.25s;pointer-events:none;z-index:9}
+.toast.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <button class="kill" id="kill" type="button">إطفاء الكل ⏻</button>
+  <span class="badge"><span class="dot"></span> ١٠ انتقالات · عربي <b>RTL</b> · كود جاهز</span>
+  <h1>انتقالات الصفحات<br><span>١٠ أشكال شغالة فعلًا</span></h1>
+  <p class="lede">كل انتقال معاينة حية جوه الكارت — دوس «روح» وشوف الحركة. الحركة في RTL معكوسة صح: الجديد بيدخل من الشمال. زرار «نسخ الكود» بينسخ ملف HTML كامل (HTML + CSS + JS) جاهز RTL، بدون مكتبات ولا صور ولا فيديو. الانتقالات بتحترم تقليل الحركة، و«إطفاء الكل» بيرجّع كل معاينة لأصلها.</p>
+</header>
+<main class="wrap">
+<div class="grid">
+<article class="card">
+  <div class="chead"><span class="num">01</span>
+    <div><h2>Fade Through <span class="ar">تلاشي</span></h2>
+    </div></div>
+  <p class="when"><b>امتى تستخدمه:</b> الأنسب كحالة افتراضية: انتقال بين شاشتين مالهمش علاقة ببعض (من قائمة لتفاصيل). أهدأ حركة ومش بتلفّ النظر.</p>
+  <div class="frame"><iframe class="eg-frame" data-k="t1" title="معاينة حية: تلاشي" loading="lazy"></iframe></div>
+  
+  <div class="acts"><button class="copy" type="button" data-k="t1">نسخ الكود</button>
+    <span class="meta">HTML + CSS + JS · RTL جاهز</span></div>
+</article>
+<article class="card">
+  <div class="chead"><span class="num">02</span>
+    <div><h2>Shared Axis X <span class="ar">محور أفقي</span></h2>
+    </div></div>
+  <p class="when"><b>امتى تستخدمه:</b> بين شاشات في نفس المستوى (تابات، خطوات). في RTL الجديد بيدخل من الشمال والقديم بيطلع لليمين.</p>
+  <div class="frame"><iframe class="eg-frame" data-k="t2" title="معاينة حية: محور أفقي" loading="lazy"></iframe></div>
+  
+  <div class="acts"><button class="copy" type="button" data-k="t2">نسخ الكود</button>
+    <span class="meta">HTML + CSS + JS · RTL جاهز</span></div>
+</article>
+<article class="card">
+  <div class="chead"><span class="num">03</span>
+    <div><h2>Slide Push <span class="ar">دفع جانبي</span></h2>
+    </div></div>
+  <p class="when"><b>امتى تستخدمه:</b> لما الشاشة الجديدة «أعمق» من اللي قبلها (قائمة ← تفاصيل). الشاشة القديمة بتتزحلق شوية لتحت الجديدة.</p>
+  <div class="frame"><iframe class="eg-frame" data-k="t3" title="معاينة حية: دفع جانبي" loading="lazy"></iframe></div>
+  
+  <div class="acts"><button class="copy" type="button" data-k="t3">نسخ الكود</button>
+    <span class="meta">HTML + CSS + JS · RTL جاهز</span></div>
+</article>
+<article class="card">
+  <div class="chead"><span class="num">04</span>
+    <div><h2>Container Transform <span class="ar">كارت بيتمدد</span></h2>
+    </div></div>
+  <p class="when"><b>امتى تستخدمه:</b> من كارت صغير لشاشة كاملة لنفس العنصر. بيربط السبب بالنتيجة — أشهر انتقال في Material.</p>
+  <div class="frame"><iframe class="eg-frame" data-k="t4" title="معاينة حية: كارت بيتمدد" loading="lazy"></iframe></div>
+  
+  <div class="acts"><button class="copy" type="button" data-k="t4">نسخ الكود</button>
+    <span class="meta">HTML + CSS + JS · RTL جاهز</span></div>
+</article>
+<article class="card">
+  <div class="chead"><span class="num">05</span>
+    <div><h2>Bottom Sheet <span class="ar">شيت بيطلع</span></h2>
+    </div></div>
+  <p class="when"><b>امتى تستخدمه:</b> تفاصيل سريعة أو فلتر من غير ما تسيب الشاشة. المستخدم بيفضل شايف اللي وراه.</p>
+  <div class="frame"><iframe class="eg-frame" data-k="t5" title="معاينة حية: شيت بيطلع" loading="lazy"></iframe></div>
+  
+  <div class="acts"><button class="copy" type="button" data-k="t5">نسخ الكود</button>
+    <span class="meta">HTML + CSS + JS · RTL جاهز</span></div>
+</article>
+<article class="card">
+  <div class="chead"><span class="num">06</span>
+    <div><h2>Zoom Fade <span class="ar">زوم وتلاشي</span></h2>
+    </div></div>
+  <p class="when"><b>امتى تستخدمه:</b> لصور ومعارض: الشاشة الجديدة بتقرب من جوه. حلو للوسائط، مش للفورم.</p>
+  <div class="frame"><iframe class="eg-frame" data-k="t6" title="معاينة حية: زوم وتلاشي" loading="lazy"></iframe></div>
+  
+  <div class="acts"><button class="copy" type="button" data-k="t6">نسخ الكود</button>
+    <span class="meta">HTML + CSS + JS · RTL جاهز</span></div>
+</article>
+<article class="card">
+  <div class="chead"><span class="num">07</span>
+    <div><h2>Stack Push <span class="ar">تراكم</span></h2>
+    </div></div>
+  <p class="when"><b>امتى تستخدمه:</b> لما بتدخل أعمق في تفاصيل (٣ مستويات): الشاشة اللي ورا بتصغر وتغبش شوية، فالمستخدم حاسس إنه دخل جوه.</p>
+  <div class="frame"><iframe class="eg-frame" data-k="t7" title="معاينة حية: تراكم" loading="lazy"></iframe></div>
+  
+  <div class="acts"><button class="copy" type="button" data-k="t7">نسخ الكود</button>
+    <span class="meta">HTML + CSS + JS · RTL جاهز</span></div>
+</article>
+<article class="card">
+  <div class="chead"><span class="num">08</span>
+    <div><h2>Morph Tab <span class="ar">تاب بيتمدد</span></h2>
+    </div></div>
+  <p class="when"><b>امتى تستخدمه:</b> بين تابات في نفس الشاشة: المحتوى بيتغيّر بمؤشر بيتحرك، مش بانتقال كامل. أخف حركة.</p>
+  <div class="frame"><iframe class="eg-frame" data-k="t8" title="معاينة حية: تاب بيتمدد" loading="lazy"></iframe></div>
+  
+  <div class="acts"><button class="copy" type="button" data-k="t8">نسخ الكود</button>
+    <span class="meta">HTML + CSS + JS · RTL جاهز</span></div>
+</article>
+<article class="card">
+  <div class="chead"><span class="num">09</span>
+    <div><h2>Curtain Reveal <span class="ar">ستارة</span></h2>
+    </div></div>
+  <p class="when"><b>امتى تستخدمه:</b> لحظة إبراز: شاشة نجاح، إعلان، فتح قسم جديد. لون العلامة بيغطي ويرجع يكشف.</p>
+  <div class="frame"><iframe class="eg-frame" data-k="t9" title="معاينة حية: ستارة" loading="lazy"></iframe></div>
+  
+  <div class="acts"><button class="copy" type="button" data-k="t9">نسخ الكود</button>
+    <span class="meta">HTML + CSS + JS · RTL جاهز</span></div>
+</article>
+<article class="card">
+  <div class="chead"><span class="num">10</span>
+    <div><h2>Spring Slide <span class="ar">سلايد بنطة</span></h2>
+    </div></div>
+  <p class="when"><b>امتى تستخدمه:</b> تطبيق ودود أو لعبة: نفس الدفع الجانبي بس بمرونة خفيفة في الآخر. متستخدمهاش في تطبيق إداري جاد.</p>
+  <div class="frame"><iframe class="eg-frame" data-k="t10" title="معاينة حية: سلايد بنطة" loading="lazy"></iframe></div>
+  
+  <div class="acts"><button class="copy" type="button" data-k="t10">نسخ الكود</button>
+    <span class="meta">HTML + CSS + JS · RTL جاهز</span></div>
+</article>
+</div>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>var DOCS = {"t1": "<!doctype html>\n<html lang=\"ar\" dir=\"rtl\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Fade Through<\/title>\n<style>\n*{box-sizing:border-box}\nbody{margin:0;min-height:100%;font-family:\"IBM Plex Sans Arabic\",\"Segoe UI\",Tahoma,sans-serif;background:#0b1119;color:#e8eef6}\n.stage{position:relative;height:230px;overflow:hidden;background:#0b1119}\n.screen{position:absolute;inset:0;padding:16px;background:#111a26;display:flex;flex-direction:column;gap:8px}\n.screen.b{background:#131f2f}\nh4{margin:0;font-size:14px}\n.row{height:34px;border-radius:9px;background:rgba(255,255,255,.06)}\n.row.s{width:70%}\n.bar{position:absolute;inset-inline:0;bottom:0;padding:10px;display:flex;justify-content:center;background:linear-gradient(to top,#0b1119,transparent)}\nbutton{font:inherit;font-size:12px;padding:8px 16px;border-radius:10px;border:0;background:#6ee7c7;color:#08121d;font-weight:700;cursor:pointer}\n\n.screen{transition:opacity .25s ease, transform .25s ease}\n.screen.b{opacity:0;transform:scale(.97);pointer-events:none}\n.stage.alt .screen.a{opacity:0;transform:scale(1.03)}\n.stage.alt .screen.b{opacity:1;transform:none;pointer-events:auto}<\/style><\/head>\n<body>\n<div class=\"stage\" id=\"stage\">\n  <section class=\"screen a\" id=\"a\"><h4>الشاشة أ — الطلبات<\/h4><div class=\"row\"><\/div><div class=\"row s\"><\/div><div class=\"row\"><\/div><\/section>\n  <section class=\"screen b\" id=\"b\"><h4>الشاشة ب — التفاصيل<\/h4><div class=\"row\"><\/div><div class=\"row\"><\/div><div class=\"row s\"><\/div><\/section>\n  <div class=\"bar\"><button id=\"go\" type=\"button\">روح<\/button><\/div>\n<\/div>\n<script>\nvar st=document.getElementById('stage');\ndocument.getElementById('go').addEventListener('click',function(){ st.classList.toggle('alt'); });\n<\/script>\n<\/body><\/html>", "t2": "<!doctype html>\n<html lang=\"ar\" dir=\"rtl\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Shared Axis X<\/title>\n<style>\n*{box-sizing:border-box}\nbody{margin:0;min-height:100%;font-family:\"IBM Plex Sans Arabic\",\"Segoe UI\",Tahoma,sans-serif;background:#0b1119;color:#e8eef6}\n.stage{position:relative;height:230px;overflow:hidden;background:#0b1119}\n.screen{position:absolute;inset:0;padding:16px;background:#111a26;display:flex;flex-direction:column;gap:8px}\n.screen.b{background:#131f2f}\nh4{margin:0;font-size:14px}\n.row{height:34px;border-radius:9px;background:rgba(255,255,255,.06)}\n.row.s{width:70%}\n.bar{position:absolute;inset-inline:0;bottom:0;padding:10px;display:flex;justify-content:center;background:linear-gradient(to top,#0b1119,transparent)}\nbutton{font:inherit;font-size:12px;padding:8px 16px;border-radius:10px;border:0;background:#6ee7c7;color:#08121d;font-weight:700;cursor:pointer}\n\n.screen{transition:transform .3s cubic-bezier(.2,.7,.3,1), opacity .3s}\n.screen.b{transform:translateX(-100%);opacity:0}\n.stage.alt .screen.a{transform:translateX(100%);opacity:0}\n.stage.alt .screen.b{transform:none;opacity:1}<\/style><\/head>\n<body>\n<div class=\"stage\" id=\"stage\">\n  <section class=\"screen a\" id=\"a\"><h4>الشاشة أ — الطلبات<\/h4><div class=\"row\"><\/div><div class=\"row s\"><\/div><div class=\"row\"><\/div><\/section>\n  <section class=\"screen b\" id=\"b\"><h4>الشاشة ب — التفاصيل<\/h4><div class=\"row\"><\/div><div class=\"row\"><\/div><div class=\"row s\"><\/div><\/section>\n  <div class=\"bar\"><button id=\"go\" type=\"button\">روح<\/button><\/div>\n<\/div>\n<script>\nvar st=document.getElementById('stage');\ndocument.getElementById('go').addEventListener('click',function(){ st.classList.toggle('alt'); });\n<\/script>\n<\/body><\/html>", "t3": "<!doctype html>\n<html lang=\"ar\" dir=\"rtl\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Slide Push<\/title>\n<style>\n*{box-sizing:border-box}\nbody{margin:0;min-height:100%;font-family:\"IBM Plex Sans Arabic\",\"Segoe UI\",Tahoma,sans-serif;background:#0b1119;color:#e8eef6}\n.stage{position:relative;height:230px;overflow:hidden;background:#0b1119}\n.screen{position:absolute;inset:0;padding:16px;background:#111a26;display:flex;flex-direction:column;gap:8px}\n.screen.b{background:#131f2f}\nh4{margin:0;font-size:14px}\n.row{height:34px;border-radius:9px;background:rgba(255,255,255,.06)}\n.row.s{width:70%}\n.bar{position:absolute;inset-inline:0;bottom:0;padding:10px;display:flex;justify-content:center;background:linear-gradient(to top,#0b1119,transparent)}\nbutton{font:inherit;font-size:12px;padding:8px 16px;border-radius:10px;border:0;background:#6ee7c7;color:#08121d;font-weight:700;cursor:pointer}\n\n.screen{transition:transform .3s cubic-bezier(.2,.7,.3,1)}\n.screen.b{transform:translateX(-100%);box-shadow:-18px 0 40px rgba(0,0,0,.45);z-index:2}\n.stage.alt .screen.a{transform:translateX(18%)}\n.stage.alt .screen.b{transform:none}<\/style><\/head>\n<body>\n<div class=\"stage\" id=\"stage\">\n  <section class=\"screen a\" id=\"a\"><h4>الشاشة أ — الطلبات<\/h4><div class=\"row\"><\/div><div class=\"row s\"><\/div><div class=\"row\"><\/div><\/section>\n  <section class=\"screen b\" id=\"b\"><h4>الشاشة ب — التفاصيل<\/h4><div class=\"row\"><\/div><div class=\"row\"><\/div><div class=\"row s\"><\/div><\/section>\n  <div class=\"bar\"><button id=\"go\" type=\"button\">روح<\/button><\/div>\n<\/div>\n<script>\nvar st=document.getElementById('stage');\ndocument.getElementById('go').addEventListener('click',function(){ st.classList.toggle('alt'); });\n<\/script>\n<\/body><\/html>", "t4": "<!doctype html>\n<html lang=\"ar\" dir=\"rtl\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Container Transform<\/title>\n<style>\n*{box-sizing:border-box}\nbody{margin:0;min-height:100%;font-family:\"IBM Plex Sans Arabic\",\"Segoe UI\",Tahoma,sans-serif;background:#0b1119;color:#e8eef6}\n.stage{position:relative;height:230px;overflow:hidden;background:#0b1119}\n.screen{position:absolute;inset:0;padding:16px;background:#111a26;display:flex;flex-direction:column;gap:8px}\n.screen.b{background:#131f2f}\nh4{margin:0;font-size:14px}\n.row{height:34px;border-radius:9px;background:rgba(255,255,255,.06)}\n.row.s{width:70%}\n.bar{position:absolute;inset-inline:0;bottom:0;padding:10px;display:flex;justify-content:center;background:linear-gradient(to top,#0b1119,transparent)}\nbutton{font:inherit;font-size:12px;padding:8px 16px;border-radius:10px;border:0;background:#6ee7c7;color:#08121d;font-weight:700;cursor:pointer}\n\n.screen{transition:transform .32s cubic-bezier(.2,.7,.3,1), opacity .2s, border-radius .32s}\n.screen.b{transform:scale(.28) translateY(60%);opacity:0;border-radius:20px;z-index:2}\n.stage.alt .screen.b{transform:none;opacity:1;border-radius:0}\n.stage.alt .screen.a{opacity:.25}<\/style><\/head>\n<body>\n<div class=\"stage\" id=\"stage\">\n  <section class=\"screen a\" id=\"a\"><h4>الشاشة أ — الطلبات<\/h4><div class=\"row\"><\/div><div class=\"row s\"><\/div><div class=\"row\"><\/div><\/section>\n  <section class=\"screen b\" id=\"b\"><h4>الشاشة ب — التفاصيل<\/h4><div class=\"row\"><\/div><div class=\"row\"><\/div><div class=\"row s\"><\/div><\/section>\n  <div class=\"bar\"><button id=\"go\" type=\"button\">روح<\/button><\/div>\n<\/div>\n<script>\nvar st=document.getElementById('stage');\ndocument.getElementById('go').addEventListener('click',function(){ st.classList.toggle('alt'); });\n<\/script>\n<\/body><\/html>", "t5": "<!doctype html>\n<html lang=\"ar\" dir=\"rtl\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Bottom Sheet<\/title>\n<style>\n*{box-sizing:border-box}\nbody{margin:0;min-height:100%;font-family:\"IBM Plex Sans Arabic\",\"Segoe UI\",Tahoma,sans-serif;background:#0b1119;color:#e8eef6}\n.stage{position:relative;height:230px;overflow:hidden;background:#0b1119}\n.screen{position:absolute;inset:0;padding:16px;background:#111a26;display:flex;flex-direction:column;gap:8px}\n.screen.b{background:#131f2f}\nh4{margin:0;font-size:14px}\n.row{height:34px;border-radius:9px;background:rgba(255,255,255,.06)}\n.row.s{width:70%}\n.bar{position:absolute;inset-inline:0;bottom:0;padding:10px;display:flex;justify-content:center;background:linear-gradient(to top,#0b1119,transparent)}\nbutton{font:inherit;font-size:12px;padding:8px 16px;border-radius:10px;border:0;background:#6ee7c7;color:#08121d;font-weight:700;cursor:pointer}\n\n.screen{transition:transform .32s cubic-bezier(.2,.7,.3,1)}\n.screen.b{transform:translateY(100%);border-radius:16px 16px 0 0;height:70%;top:auto;bottom:0;z-index:2}\n.stage.alt .screen.b{transform:none}\n.stage.alt .screen.a{opacity:.6}<\/style><\/head>\n<body>\n<div class=\"stage\" id=\"stage\">\n  <section class=\"screen a\" id=\"a\"><h4>الشاشة أ — الطلبات<\/h4><div class=\"row\"><\/div><div class=\"row s\"><\/div><div class=\"row\"><\/div><\/section>\n  <section class=\"screen b\" id=\"b\"><h4>الشاشة ب — التفاصيل<\/h4><div class=\"row\"><\/div><div class=\"row\"><\/div><div class=\"row s\"><\/div><\/section>\n  <div class=\"bar\"><button id=\"go\" type=\"button\">روح<\/button><\/div>\n<\/div>\n<script>\nvar st=document.getElementById('stage');\ndocument.getElementById('go').addEventListener('click',function(){ st.classList.toggle('alt'); });\n<\/script>\n<\/body><\/html>", "t6": "<!doctype html>\n<html lang=\"ar\" dir=\"rtl\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Zoom Fade<\/title>\n<style>\n*{box-sizing:border-box}\nbody{margin:0;min-height:100%;font-family:\"IBM Plex Sans Arabic\",\"Segoe UI\",Tahoma,sans-serif;background:#0b1119;color:#e8eef6}\n.stage{position:relative;height:230px;overflow:hidden;background:#0b1119}\n.screen{position:absolute;inset:0;padding:16px;background:#111a26;display:flex;flex-direction:column;gap:8px}\n.screen.b{background:#131f2f}\nh4{margin:0;font-size:14px}\n.row{height:34px;border-radius:9px;background:rgba(255,255,255,.06)}\n.row.s{width:70%}\n.bar{position:absolute;inset-inline:0;bottom:0;padding:10px;display:flex;justify-content:center;background:linear-gradient(to top,#0b1119,transparent)}\nbutton{font:inherit;font-size:12px;padding:8px 16px;border-radius:10px;border:0;background:#6ee7c7;color:#08121d;font-weight:700;cursor:pointer}\n\n.screen{transition:transform .3s ease, opacity .3s ease}\n.screen.b{transform:scale(.86);opacity:0}\n.stage.alt .screen.a{transform:scale(1.08);opacity:0}\n.stage.alt .screen.b{transform:none;opacity:1}<\/style><\/head>\n<body>\n<div class=\"stage\" id=\"stage\">\n  <section class=\"screen a\" id=\"a\"><h4>الشاشة أ — الطلبات<\/h4><div class=\"row\"><\/div><div class=\"row s\"><\/div><div class=\"row\"><\/div><\/section>\n  <section class=\"screen b\" id=\"b\"><h4>الشاشة ب — التفاصيل<\/h4><div class=\"row\"><\/div><div class=\"row\"><\/div><div class=\"row s\"><\/div><\/section>\n  <div class=\"bar\"><button id=\"go\" type=\"button\">روح<\/button><\/div>\n<\/div>\n<script>\nvar st=document.getElementById('stage');\ndocument.getElementById('go').addEventListener('click',function(){ st.classList.toggle('alt'); });\n<\/script>\n<\/body><\/html>", "t7": "<!doctype html>\n<html lang=\"ar\" dir=\"rtl\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Stack Push<\/title>\n<style>\n*{box-sizing:border-box}\nbody{margin:0;min-height:100%;font-family:\"IBM Plex Sans Arabic\",\"Segoe UI\",Tahoma,sans-serif;background:#0b1119;color:#e8eef6}\n.stage{position:relative;height:230px;overflow:hidden;background:#0b1119}\n.screen{position:absolute;inset:0;padding:16px;background:#111a26;display:flex;flex-direction:column;gap:8px}\n.screen.b{background:#131f2f}\nh4{margin:0;font-size:14px}\n.row{height:34px;border-radius:9px;background:rgba(255,255,255,.06)}\n.row.s{width:70%}\n.bar{position:absolute;inset-inline:0;bottom:0;padding:10px;display:flex;justify-content:center;background:linear-gradient(to top,#0b1119,transparent)}\nbutton{font:inherit;font-size:12px;padding:8px 16px;border-radius:10px;border:0;background:#6ee7c7;color:#08121d;font-weight:700;cursor:pointer}\n\n.screen{transition:transform .32s cubic-bezier(.2,.7,.3,1), filter .32s, opacity .32s}\n.screen.b{transform:translateX(-100%);z-index:2}\n.stage.alt .screen.a{transform:scale(.9);filter:brightness(.6);opacity:.7}\n.stage.alt .screen.b{transform:none}<\/style><\/head>\n<body>\n<div class=\"stage\" id=\"stage\">\n  <section class=\"screen a\" id=\"a\"><h4>الشاشة أ — الطلبات<\/h4><div class=\"row\"><\/div><div class=\"row s\"><\/div><div class=\"row\"><\/div><\/section>\n  <section class=\"screen b\" id=\"b\"><h4>الشاشة ب — التفاصيل<\/h4><div class=\"row\"><\/div><div class=\"row\"><\/div><div class=\"row s\"><\/div><\/section>\n  <div class=\"bar\"><button id=\"go\" type=\"button\">روح<\/button><\/div>\n<\/div>\n<script>\nvar st=document.getElementById('stage');\ndocument.getElementById('go').addEventListener('click',function(){ st.classList.toggle('alt'); });\n<\/script>\n<\/body><\/html>", "t8": "<!doctype html>\n<html lang=\"ar\" dir=\"rtl\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Morph Tab<\/title>\n<style>\n*{box-sizing:border-box}\nbody{margin:0;min-height:100%;font-family:\"IBM Plex Sans Arabic\",\"Segoe UI\",Tahoma,sans-serif;background:#0b1119;color:#e8eef6}\n.stage{position:relative;height:230px;overflow:hidden;background:#0b1119}\n.screen{position:absolute;inset:0;padding:16px;background:#111a26;display:flex;flex-direction:column;gap:8px}\n.screen.b{background:#131f2f}\nh4{margin:0;font-size:14px}\n.row{height:34px;border-radius:9px;background:rgba(255,255,255,.06)}\n.row.s{width:70%}\n.bar{position:absolute;inset-inline:0;bottom:0;padding:10px;display:flex;justify-content:center;background:linear-gradient(to top,#0b1119,transparent)}\nbutton{font:inherit;font-size:12px;padding:8px 16px;border-radius:10px;border:0;background:#6ee7c7;color:#08121d;font-weight:700;cursor:pointer}\n\n.screen{transition:opacity .18s ease, transform .22s ease}\n.screen.b{opacity:0;transform:translateY(6px);pointer-events:none}\n.stage.alt .screen.a{opacity:0;transform:translateY(-6px)}\n.stage.alt .screen.b{opacity:1;transform:none;pointer-events:auto}<\/style><\/head>\n<body>\n<div class=\"stage\" id=\"stage\">\n  <section class=\"screen a\" id=\"a\"><h4>الشاشة أ — الطلبات<\/h4><div class=\"row\"><\/div><div class=\"row s\"><\/div><div class=\"row\"><\/div><\/section>\n  <section class=\"screen b\" id=\"b\"><h4>الشاشة ب — التفاصيل<\/h4><div class=\"row\"><\/div><div class=\"row\"><\/div><div class=\"row s\"><\/div><\/section>\n  <div class=\"bar\"><button id=\"go\" type=\"button\">روح<\/button><\/div>\n<\/div>\n<script>\nvar st=document.getElementById('stage');\ndocument.getElementById('go').addEventListener('click',function(){ st.classList.toggle('alt'); });\n<\/script>\n<\/body><\/html>", "t9": "<!doctype html>\n<html lang=\"ar\" dir=\"rtl\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Curtain Reveal<\/title>\n<style>\n*{box-sizing:border-box}\nbody{margin:0;min-height:100%;font-family:\"IBM Plex Sans Arabic\",\"Segoe UI\",Tahoma,sans-serif;background:#0b1119;color:#e8eef6}\n.stage{position:relative;height:230px;overflow:hidden;background:#0b1119}\n.screen{position:absolute;inset:0;padding:16px;background:#111a26;display:flex;flex-direction:column;gap:8px}\n.screen.b{background:#131f2f}\nh4{margin:0;font-size:14px}\n.row{height:34px;border-radius:9px;background:rgba(255,255,255,.06)}\n.row.s{width:70%}\n.bar{position:absolute;inset-inline:0;bottom:0;padding:10px;display:flex;justify-content:center;background:linear-gradient(to top,#0b1119,transparent)}\nbutton{font:inherit;font-size:12px;padding:8px 16px;border-radius:10px;border:0;background:#6ee7c7;color:#08121d;font-weight:700;cursor:pointer}\n\n.curtain{position:absolute;inset:0;background:#6ee7c7;transform:scaleX(0);transform-origin:right;z-index:3;pointer-events:none;\ntransition:transform .26s ease}\n.stage.mid .curtain{transform:scaleX(1)}\n.screen.b{opacity:0}\n.stage.alt .screen.b{opacity:1}\n.stage.alt .screen.a{opacity:0}<\/style><\/head>\n<body>\n<div class=\"stage\" id=\"stage\">\n  <section class=\"screen a\" id=\"a\"><h4>الشاشة أ — الطلبات<\/h4><div class=\"row\"><\/div><div class=\"row s\"><\/div><div class=\"row\"><\/div><\/section>\n  <section class=\"screen b\" id=\"b\"><h4>الشاشة ب — التفاصيل<\/h4><div class=\"row\"><\/div><div class=\"row\"><\/div><div class=\"row s\"><\/div><\/section>\n  <div class=\"bar\"><button id=\"go\" type=\"button\">روح<\/button><\/div>\n<\/div>\n<script>\nvar st=document.getElementById('stage');\ndocument.getElementById('go').addEventListener('click',function(){\n  st.classList.add('mid');\n  setTimeout(function(){ st.classList.toggle('alt'); st.classList.remove('mid'); },270);\n});\n<\/script>\n<\/body><\/html>", "t10": "<!doctype html>\n<html lang=\"ar\" dir=\"rtl\">\n<head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Spring Slide<\/title>\n<style>\n*{box-sizing:border-box}\nbody{margin:0;min-height:100%;font-family:\"IBM Plex Sans Arabic\",\"Segoe UI\",Tahoma,sans-serif;background:#0b1119;color:#e8eef6}\n.stage{position:relative;height:230px;overflow:hidden;background:#0b1119}\n.screen{position:absolute;inset:0;padding:16px;background:#111a26;display:flex;flex-direction:column;gap:8px}\n.screen.b{background:#131f2f}\nh4{margin:0;font-size:14px}\n.row{height:34px;border-radius:9px;background:rgba(255,255,255,.06)}\n.row.s{width:70%}\n.bar{position:absolute;inset-inline:0;bottom:0;padding:10px;display:flex;justify-content:center;background:linear-gradient(to top,#0b1119,transparent)}\nbutton{font:inherit;font-size:12px;padding:8px 16px;border-radius:10px;border:0;background:#6ee7c7;color:#08121d;font-weight:700;cursor:pointer}\n\n.screen{transition:transform .42s cubic-bezier(.34,1.56,.64,1)}\n.screen.b{transform:translateX(-100%)}\n.stage.alt .screen.a{transform:translateX(100%)}\n.stage.alt .screen.b{transform:none}<\/style><\/head>\n<body>\n<div class=\"stage\" id=\"stage\">\n  <section class=\"screen a\" id=\"a\"><h4>الشاشة أ — الطلبات<\/h4><div class=\"row\"><\/div><div class=\"row s\"><\/div><div class=\"row\"><\/div><\/section>\n  <section class=\"screen b\" id=\"b\"><h4>الشاشة ب — التفاصيل<\/h4><div class=\"row\"><\/div><div class=\"row\"><\/div><div class=\"row s\"><\/div><\/section>\n  <div class=\"bar\"><button id=\"go\" type=\"button\">روح<\/button><\/div>\n<\/div>\n<script>\nvar st=document.getElementById('stage');\ndocument.getElementById('go').addEventListener('click',function(){ st.classList.toggle('alt'); });\n<\/script>\n<\/body><\/html>"};</script>
+<script>
+(function(){
+  var frames=[].slice.call(document.querySelectorAll('.eg-frame'));
+  function paint(f){ f.srcdoc = DOCS[f.dataset.k]; }
+  frames.forEach(function(f){ f.srcdoc = DOCS[f.dataset.k]; });
+
+  var toast=document.getElementById('toast'), tt;
+  function say(msg){ toast.textContent=msg; toast.classList.add('on'); clearTimeout(tt); tt=setTimeout(function(){toast.classList.remove('on');},1800); }
+
+  document.getElementById('kill').addEventListener('click',function(){
+    frames.forEach(paint);
+    say('تم إطفاء كل الحركات');
+  });
+
+  document.querySelectorAll('.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var code=DOCS[btn.dataset.k];
+      function ok(){ btn.textContent='تم النسخ ✓'; btn.classList.add('done'); say('الكود اتنسخ — الصقه في ملف .html');
+        setTimeout(function(){ btn.textContent='نسخ الكود'; btn.classList.remove('done'); },1600); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(code).then(ok).catch(function(){ fallback(); });
+      } else { fallback(); }
+      function fallback(){
+        var ta=document.createElement('textarea'); ta.value=code; ta.setAttribute('readonly','');
+        ta.style.position='fixed'; ta.style.top='-1000px'; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); ok(); }catch(e){ say('مش قادر ينسخ — حدد الكود بإيدك'); }
+        ta.remove();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
